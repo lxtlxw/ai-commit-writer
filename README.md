@@ -82,7 +82,7 @@ This tool uses Claude API. Get your key at https://console.anthropic.com/
 
 If this tool saves you time, consider sponsoring:
 
-👉 [GitHub Sponsors](https://github.com/sponsors/你的用户名)
+👉 [GitHub Sponsors](https://github.com/sponsors/lxtlxw)
 
 Your sponsorship keeps the project alive and unlocks unlimited daily usage.
 

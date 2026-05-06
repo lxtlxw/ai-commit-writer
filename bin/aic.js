@@ -222,7 +222,7 @@ async function main() {
     if (used >= 5) {
       console.log('\n⚠️  免费版每日限制 5 次。');
       console.log('   赞助项目后解锁无限使用：');
-      console.log('   https://github.com/sponsors/你的用户名\n');
+      console.log('   https://github.com/sponsors/lxtlxw\n');
       return;
     }
   }

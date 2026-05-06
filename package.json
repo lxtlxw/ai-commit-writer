@@ -14,12 +14,12 @@
     "claude",
     "developer-tools"
   ],
-  "homepage": "https://github.com/你的用户名/ai-commit-writer",
+  "homepage": "https://github.com/lxtlxw/ai-commit-writer",
   "repository": {
     "type": "git",
-    "url": "https://github.com/你的用户名/ai-commit-writer"
+    "url": "https://github.com/lxtlxw/ai-commit-writer"
   },
-  "funding": "https://github.com/sponsors/你的用户名",
+  "funding": "https://github.com/sponsors/lxtlxw",
   "license": "MIT",
   "engines": { "node": ">=18" },
   "type": "module",
