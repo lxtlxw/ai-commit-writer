@@ -8,6 +8,8 @@ Analyze staged changes → Write meaningful conventional commits → Done.
 npx ai-commit-writer
 ```
 
+🌐 **Website:** https://lxtlxw.github.io/ai-commit-writer/
+
 ## Why?
 
 Most developers write bad commit messages. This tool analyzes your actual code changes and writes clear, conventional, meaningful commit messages so you don't have to.
